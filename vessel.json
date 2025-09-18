@@ -1,0 +1,15 @@
+{
+  "name": "rivus-academia",
+  "build": {
+    "command": "next build",
+    "output": ".next"
+  },
+  "deploy": {
+    "command": "next start",
+    "port": 3000
+  },
+  "env": {
+    "NODE_ENV": "production",
+    "NEXT_PUBLIC_SITE_URL": "https://rivus-academia.example.com"
+  }
+}
